@@ -1,0 +1,12 @@
+{
+  "name": "arabic-writing-market",
+  "description": "مهارات الصياغة العربية البشرية",
+  "owner": { "name": "arabic-human-writing authors" },
+  "plugins": [
+    {
+      "name": "arabic-human-writing",
+      "source": "./",
+      "description": "صياغة عربية بشرية بلا فواصل"
+    }
+  ]
+}

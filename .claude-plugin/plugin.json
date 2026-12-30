@@ -1,0 +1,7 @@
+{
+  "name": "arabic-human-writing",
+  "version": "0.1.0",
+  "description": "صياغة عربية بشرية بلا فواصل: قانونية وواتساب وتواصل وتسويق ومراجعة",
+  "author": { "name": "arabic-human-writing authors" },
+  "keywords": ["arabic", "writing", "legal", "marketing", "humanizer"]
+}
